@@ -1,25 +1,24 @@
 class Solution {
 public:
-    int trap(vector<int>& height) {
-        int n = height.size();
-        int ans=0;
-        int l=0,r=n-1;
-        int lmax=0,rmax=0;
+    int trap(const vector<int>& height) {
+        if (height.size() < 3) return 0; // Need at least 3 bars to trap water
 
-        while(l<r){
-            lmax=max(lmax,height[l]);
-            rmax=max(rmax,height[r]);
+        int left = 0, right = height.size() - 1;
+        int leftMax = height[left], rightMax = height[right];
+        int water = 0;
 
-            if(lmax<rmax){// for left side
-              ans+=(lmax-height[l]);
-              l++;
-
-            }else{//for right side
-              ans+=(rmax-height[r]);
-              r--;
+        while (left < right) {
+            if (leftMax < rightMax) {
+                left++;
+                leftMax = max(leftMax, height[left]);
+                water += leftMax - height[left];
+            } else {
+                right--;
+                rightMax = max(rightMax, height[right]);
+                water += rightMax - height[right];
             }
         }
 
-        return ans;
+        return water;
     }
 };
