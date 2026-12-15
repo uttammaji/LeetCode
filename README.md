@@ -319,6 +319,7 @@ LeetCode Problem Solving History save
 | [0042-trapping-rain-water](https://github.com/uttammaji/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/uttammaji/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/uttammaji/LeetCode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/uttammaji/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/uttammaji/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/uttammaji/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/uttammaji/LeetCode/tree/master/0503-next-greater-element-ii) |
@@ -417,6 +418,7 @@ LeetCode Problem Solving History save
 | ------- |
 | [0146-lru-cache](https://github.com/uttammaji/LeetCode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/uttammaji/LeetCode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/uttammaji/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/uttammaji/LeetCode/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -458,4 +460,8 @@ LeetCode Problem Solving History save
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/uttammaji/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/uttammaji/LeetCode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
