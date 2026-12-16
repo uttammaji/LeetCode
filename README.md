@@ -120,6 +120,7 @@ LeetCode Problem Solving History save
 | [0066-plus-one](https://github.com/uttammaji/LeetCode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/uttammaji/LeetCode/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/uttammaji/LeetCode/tree/master/0509-fibonacci-number) |
+| [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [2409-count-days-spent-together](https://github.com/uttammaji/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2965-find-missing-and-repeated-values](https://github.com/uttammaji/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Recursion
@@ -181,6 +182,7 @@ LeetCode Problem Solving History save
 | [0147-insertion-sort-list](https://github.com/uttammaji/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/uttammaji/LeetCode/tree/master/0169-majority-element) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/uttammaji/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/uttammaji/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Counting
 |  |
@@ -268,6 +270,7 @@ LeetCode Problem Solving History save
 | [0344-reverse-string](https://github.com/uttammaji/LeetCode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/uttammaji/LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/uttammaji/LeetCode/tree/master/0567-permutation-in-string) |
+| [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/uttammaji/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2409-count-days-spent-together](https://github.com/uttammaji/LeetCode/tree/master/2409-count-days-spent-together) |
 ## Trie
@@ -464,4 +467,8 @@ LeetCode Problem Solving History save
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/uttammaji/LeetCode/tree/master/0225-implement-stack-using-queues) |
+## Lexicographically Minimal String Rotation
+|  |
+| ------- |
+| [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 <!---LeetCode Topics End-->
