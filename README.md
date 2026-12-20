@@ -50,6 +50,7 @@ LeetCode Problem Solving History save
 | [0209-minimum-size-subarray-sum](https://github.com/uttammaji/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/uttammaji/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/uttammaji/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/uttammaji/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/uttammaji/LeetCode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/uttammaji/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -84,6 +85,7 @@ LeetCode Problem Solving History save
 | [0142-linked-list-cycle-ii](https://github.com/uttammaji/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/uttammaji/LeetCode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/uttammaji/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/uttammaji/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/uttammaji/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/uttammaji/LeetCode/tree/master/0567-permutation-in-string) |
@@ -120,6 +122,7 @@ LeetCode Problem Solving History save
 | [0050-powx-n](https://github.com/uttammaji/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/uttammaji/LeetCode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/uttammaji/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/uttammaji/LeetCode/tree/master/0509-fibonacci-number) |
 | [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [2409-count-days-spent-together](https://github.com/uttammaji/LeetCode/tree/master/2409-count-days-spent-together) |
@@ -142,6 +145,7 @@ LeetCode Problem Solving History save
 | [0090-subsets-ii](https://github.com/uttammaji/LeetCode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/uttammaji/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/uttammaji/LeetCode/tree/master/0137-single-number-ii) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/uttammaji/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [1009-complement-of-base-10-integer](https://github.com/uttammaji/LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/uttammaji/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -182,6 +186,7 @@ LeetCode Problem Solving History save
 | [0088-merge-sorted-array](https://github.com/uttammaji/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/uttammaji/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/uttammaji/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/uttammaji/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/uttammaji/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -244,6 +249,7 @@ LeetCode Problem Solving History save
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/uttammaji/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/uttammaji/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/uttammaji/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/uttammaji/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/uttammaji/LeetCode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/uttammaji/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
