@@ -124,6 +124,7 @@ LeetCode Problem Solving History save
 | [0067-add-binary](https://github.com/uttammaji/LeetCode/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/uttammaji/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/uttammaji/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/uttammaji/LeetCode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/uttammaji/LeetCode/tree/master/0509-fibonacci-number) |
 | [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
 | [2409-count-days-spent-together](https://github.com/uttammaji/LeetCode/tree/master/2409-count-days-spent-together) |
@@ -484,4 +485,8 @@ LeetCode Problem Solving History save
 |  |
 | ------- |
 | [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/uttammaji/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
