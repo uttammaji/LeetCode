@@ -93,6 +93,7 @@ LeetCode Problem Solving History save
 | [0560-subarray-sum-equals-k](https://github.com/uttammaji/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/uttammaji/LeetCode/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/uttammaji/LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/uttammaji/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/uttammaji/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/uttammaji/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/uttammaji/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -291,6 +292,7 @@ LeetCode Problem Solving History save
 | [0443-string-compression](https://github.com/uttammaji/LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/uttammaji/LeetCode/tree/master/0567-permutation-in-string) |
 | [0899-orderly-queue](https://github.com/uttammaji/LeetCode/tree/master/0899-orderly-queue) |
+| [1796-second-largest-digit-in-a-string](https://github.com/uttammaji/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/uttammaji/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2409-count-days-spent-together](https://github.com/uttammaji/LeetCode/tree/master/2409-count-days-spent-together) |
 ## Trie
